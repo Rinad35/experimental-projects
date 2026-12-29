@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- CONTACT -->
+    <section class="contact-section section" id="contact">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">GET IN TOUCH</p>
+
+            <h2>Share Your Adventure</h2>
+
+            <p>
+                Have a question or know a beautiful trail?
+                We would love to hear from you.
+            </p>
+
+        </div>
+
+        <form id="contactForm" class="contact-form">
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="message">Your Message</label>
+            <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+
+            
+<div id="formMessage"></div>
+
+<div class="contact-buttons">
+
+    <button type="submit" class="send-button">
+        Send Message →
+    </button>
+
+    <button type="button" class="contact"
+        onclick="window.location.href='index.html'">
+        ← Return to Main
+    </button>
+
+</div>
+</form>
+</section>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
